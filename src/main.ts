@@ -128,13 +128,13 @@ if (rootEl) {
         <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.08fr_1fr] lg:gap-14 lg:px-8 lg:py-24">
           <!-- Hero Copy -->
           <div>
-            <div class="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium tracking-wide text-white/90 backdrop-blur-sm">
-              <span>Mettito Automaton Ltd — Water, Controls &amp; Power</span>
-            </div>
-
-            <h1 class="mt-6 font-display text-4xl font-extrabold leading-[1.04] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
-              Engineered water plants, smart controls, dependable power.
+            <h1 class="font-display text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl">
+              Mettito Automaton Ltd — Water, Controls &amp; Power
             </h1>
+
+            <h2 class="mt-5 font-display text-4xl font-extrabold leading-[1.04] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
+              Engineered water plants, smart controls, dependable power.
+            </h2>
 
             <p class="mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
               Mettito Automaton Ltd designs, builds, and maintains reverse osmosis systems, sewage treatment plants, PLC and SCADA panels, solar pumping, power distribution, and HVAC infrastructure across Kenya and East Africa.
