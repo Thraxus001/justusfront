@@ -2,7 +2,10 @@ import { SERVICE_OPTIONS } from "../data/products";
 import { icon } from "./icons";
 import { escapeHtml } from "./shell";
 
-const API_URL: string = (import.meta.env.VITE_API_URL ?? "") + "/api/contact";
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "https://justusback.onrender.com" : "");
+const API_URL: string = `${API_BASE_URL}/api/contact`;
 
 export interface ContactFormOptions {
   formId?: string;
